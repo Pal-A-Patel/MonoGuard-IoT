@@ -1,0 +1,7 @@
+# Python packages used by MonoGuard_IoT_final.ipynb
+# Zeek is installed separately by the notebook (it is not a Python package)
+xgboost
+pandas
+numpy
+matplotlib
+dpkt
